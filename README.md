@@ -175,23 +175,3 @@ See [`reasoning_gym/README.md`](reasoning_gym/README.md) for setup, training, an
 ## Acknowledgments
 
 The Q programming experiments use the [qqWen](https://huggingface.co/morganstanley/qqWen-7B-pretrain) family of models released by Morgan Stanley. We thank them for making these models publicly available.
-
-## Citation
-
-```bibtex
-@article{cbrl2026,
-    title={Context Bootstrapped Reinforcement Learning},
-    author={Saaket Agashe, Jayanth Srinivasa, Gaowen Liu, Ramana Kompella, Xin Eric Wang},
-    year={2026}
-}
-```
-
-The Q programming experiments build on qqWen:
-```bibtex
-@misc{qqwen2025,
-    title={qqWen: Training and Evaluating LLMs for KDB/Q Code Generation},
-    author={Morgan Stanley},
-    year={2025},
-    url={https://huggingface.co/morganstanley/qqWen-7B-pretrain}
-}
-```
