@@ -1,0 +1,29 @@
+# Evaluation config for the Sokoban finetuned Qwen 2.5 3B model
+
+model_path: /teamspace/studios/this_studio/reasoning-gym/training/sokoban_qwen3b_cbrl
+max_tokens: 2048 
+temperature: 0.6 
+top_p: 0.9  
+dtype: bfloat16
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: sokoban
+    datasets:
+      - dataset: sokoban
+        size: 100
+        seed: 96
+        params:
+          min_w: 6
+          max_w: 10
+          min_h: 6
+          max_h: 10
+          min_boxes: 4
+          max_boxes: 10
+          max_depth: 80

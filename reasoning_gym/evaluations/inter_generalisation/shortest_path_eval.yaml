@@ -1,0 +1,27 @@
+# Evaluation config for the Shortest Path finetuned Qwen 2.5 3B model
+
+model_path: /teamspace/studios/this_studio/reasoning-gym/training/qwen3b
+max_tokens: 512
+temperature: 1.0
+top_p: 1.0
+dtype: bfloat16
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: shortest_path
+    datasets:
+      - dataset: shortest_path
+        size: 100
+        seed: 42
+        params:
+          min_rows: 5
+          max_rows: 9
+          min_cols: 5
+          max_cols: 9
+          p_blocked: 0.35

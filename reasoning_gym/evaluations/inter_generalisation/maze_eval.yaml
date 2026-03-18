@@ -1,0 +1,26 @@
+# Evaluation config for the Maze finetuned Qwen 2.5 3B model
+
+model_path: /teamspace/studios/this_studio/reasoning-gym/training/maze_qwen3b_cbrl
+max_tokens: 512
+temperature: 1.0
+top_p: 1.0
+dtype: bfloat16
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: maze
+    datasets:
+      - dataset: maze
+        size: 100
+        seed: 42
+        params:
+          min_dist: 5
+          max_dist: 12
+          min_grid_size: 5
+          max_grid_size: 12

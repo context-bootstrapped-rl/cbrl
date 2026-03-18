@@ -1,0 +1,22 @@
+# Evaluation config for the Manipulate Matrix fine-tuned Qwen 2.5 3B model
+
+# Update this path to point at the HF-converted checkpoint for your trained model.
+model_path: /data3/saaket/checkpoints/rg-grpo/manipulate_matrix_qwen_3b_cbrl_500
+max_tokens: 1024
+temperature: 0.6
+dtype: bfloat16
+top_p: 0.9
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: algorithmic
+    datasets:
+      - dataset: manipulate_matrix
+        size: 100
+        seed: 101

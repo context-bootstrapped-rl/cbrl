@@ -1,0 +1,22 @@
+# Evaluation config for the Mini Sudoku fine-tuned Qwen 2.5 3B model
+
+# Set this to the HF export directory for your trained checkpoint.
+model_path: /teamspace/studios/this_studio/reasoning-gym/training/mini_sudoku_qwen_3b_injection
+max_tokens: 512
+temperature: 0.6
+dtype: bfloat16
+top_p: 0.9
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: games
+    datasets:
+      - dataset: mini_sudoku
+        size: 100
+        seed: 77

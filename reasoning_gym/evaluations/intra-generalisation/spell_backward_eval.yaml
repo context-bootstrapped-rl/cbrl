@@ -1,0 +1,22 @@
+# Evaluation config for the Spell Backward fine-tuned Qwen 2.5 3B model
+
+# Update model_path once you export the trained checkpoint to HF format.
+model_path: /data3/saaket/checkpoints/rg-grpo/spell_backward_qwen_3b_baseline
+max_tokens: 512
+temperature: 0.6
+dtype: bfloat16
+top_p: 0.9
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: algorithmic
+    datasets:
+      - dataset: spell_backward
+        size: 100
+        seed: 42

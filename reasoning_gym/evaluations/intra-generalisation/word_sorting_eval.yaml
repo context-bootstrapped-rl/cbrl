@@ -1,0 +1,23 @@
+# Evaluation config for the Word Sorting fine-tuned Qwen 2.5 3B model
+
+# Update this path to point at the HF-converted checkpoint for your trained model.
+model_path: /data2/saaket/checkpoints/rg-grpo-sample-efficiency/word_sorting_qwen_3b_steps_100/hf_eval_100
+max_tokens: 512
+temperature: 0.6
+dtype: bfloat16
+top_p: 0.9
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: algorithmic
+    datasets:
+      - dataset: word_sorting
+        size: 100
+        seed: 42
+

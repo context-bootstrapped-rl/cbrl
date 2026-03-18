@@ -1,0 +1,4 @@
+gymnasium==1.2.0
+gym==0.26.2
+alfworld[full]
+vllm==0.8.5post1

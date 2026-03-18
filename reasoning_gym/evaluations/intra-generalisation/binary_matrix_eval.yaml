@@ -1,0 +1,24 @@
+# Evaluation config for the Binary Matrix finetuned Qwen 2.5 3B model
+
+model_path: /teamspace/studios/this_studio/reasoning-gym/training/binary_matrix_qwen3b_baseline
+max_tokens: 512
+temperature: 0.6
+top_p: 1.0
+dtype: bfloat16
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: binary_matrix
+    datasets:
+      - dataset: binary_matrix
+        size: 100
+        seed: 3
+        params:
+          min_n: 2
+          max_n: 6

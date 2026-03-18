@@ -1,0 +1,21 @@
+# Evaluation config for the ARC 1D finetuned Qwen 2.5 3B model
+
+model_path: /teamspace/studios/this_studio/reasoning-gym/training/qwen3b_baseline
+max_tokens: 2048
+temperature: 0.6
+dtype: bfloat16
+top_p: 0.9
+developer_prompt: DeepSeekZero
+developer_role: system
+
+output_dir: results
+save_metadata: true
+save_full_results: true
+eval_repeats: 3
+
+categories:
+  - category: arc
+    datasets:
+      - dataset: arc_1d
+        size: 100
+        seed: 98
